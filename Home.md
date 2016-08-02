@@ -1,0 +1,9 @@
+## Errata for Horenstein/2e
+Please keep the rows in ascending page order, to facilitate fast lookup.
+
+| Page | Context                                        | Correction                                          | Submitter | Date       |
+|------|-----------------------------------------------------|-----------------------------------------------------|-----------|------------|
+| 332  | 2nd line after eqn 6.46                             | Last word  on the line should be RB, not RE.        | karim     | 2016-08-02 |
+| 338  | Last word of 1st paragraph should be 6.83, not 6.80 | Last word of 1st paragraph should be 6.83, not 6.80 | karim     | 2016-08-02 |
+|372      | Upper left of page, for part (d), text reads "At what value of vIN will vOUT lie midway between the two limits found in parts (a) and (b)?"  | " ... limits found in parts (b) and (c)?"                                 |   karim        | 2016-08-02           |
+|      |                                                     |                                                     |           |            |
