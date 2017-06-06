@@ -4,6 +4,7 @@ Please keep the rows in ascending page order, to facilitate fast lookup.
 | Page | Context       | Correction    | Submitter | Date       |
 |------|-----------------------------------------------------|-----------------------------------------------------|-----------|------------|
 | 30  | Q1.31:The current, I1, should be 10 mA, not -10 mA.  |   The direction of the current is already clearly indicated by the downward arrow in Fig P1.30, so making its value negative is incorrect.  | Mario  | 2016-05-29
+| 137 | Eqn 3.46 | The resistor in the denominator of the 2nd term should be R_2, not R_s | Matthew Rostad | 2017-06-05 |
 | 167 | Q3.135 Find the ac component of ... | Assume the voltage across D1 is 0.7V, and use this to calculate that across D2 | karim | 2016-08-05 |
 | 224 | Q4.72: Figure P4.72 | The vOUT terminal labels are accidentally reversed in polarity in all 4 parts a-d| naqvik | 2017-05-25|
 | 332  | 2nd line after eqn 6.46                             | Last word  on the line should be RB, not RE.        | karim     | 2016-08-02 |
