@@ -12,3 +12,4 @@ Please keep the rows in ascending page order, to facilitate fast lookup.
 |372      | Upper left of page, for part (d), text reads "At what value of vIN will vOUT lie midway between the two limits found in parts (a) and (b)?"  | " ... limits found in parts (b) and (c)?"                                 |   karim        | 2016-08-02           |
 | 1106 | Solution to Q5.91: (a) iB=19.6 &micro;A (b) iC=0.98 mA | (a) iB=98.04 &micro;A (b) iC=4.902mA | armin | 2016-08-03|
 | 1107     | Q.6.32 solution: Answers given for parts b, c, and e are incorrect: (b) vOUT=2V, (c) vOUT=3.4V, (e) not answered         | (b) vOUT=5V, (c) vOUT=1.351V, (e) Vpeak=0.395V    |  karim         |  2016-08-02          |
+| 1110 | QA.29 solution: W/L = 11.7 is incorrect | W/L = 41.69 | karim | 2017-06-09 |
