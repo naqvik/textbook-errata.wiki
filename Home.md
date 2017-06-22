@@ -7,6 +7,7 @@ Please keep the rows in ascending page order, to facilitate fast lookup.
 | 137 | Eqn 3.46 | The resistor in the denominator of the 2nd term should be R_2, not R_s | Matthew Rostad | 2017-06-05 |
 | 167 | Q3.135 Find the ac component of ... | Assume the voltage across D1 is 0.7V, and use this to calculate that across D2 | karim | 2016-08-05 |
 | 224 | Q4.72: Figure P4.72 | The vOUT terminal labels are accidentally reversed in polarity in all 4 parts a-d| karim | 2017-05-25|
+| 239 | Exercise 5.1 | The value of 7.3V should be changed to about 4.4V | Robin Pandher | 2017-06-22 |
 | 307 | Q5.126: Consider the circuit of Fig. P5.44 | Should read **Fig. 5.44** | Zuoxiu Xing | 2017-06-13 |
 | 307 | Q5.129: A photodiode with beta_I = 0.2mA/lm | The unit "lm" has never been defined | karim | 2017-06-13 |
 | 332  | 2nd line after eqn 6.46                             | Last word  on the line should be RB, not RE.        | karim     | 2016-08-02 |
